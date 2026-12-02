@@ -3,3 +3,13 @@ Human-Detector/input_video.mp4
 Human-Detector/output_video.mp4
 .venv/
 __pycache__/
+
+# Motor-Actuation saved motor positions (machine-specific)
+Motor-Actuation/.motor_state.json
+# Shared modules copied into the UNO Q app by Motor-Actuation/unoq/install_app.sh
+Motor-Actuation/unoq/scissor_motors/python/config.py
+Motor-Actuation/unoq/scissor_motors/python/scissor_kinematics.py
+Motor-Actuation/unoq/scissor_motors/python/console.py
+Motor-Actuation/unoq/scissor_motors/python/calibration.py
+Motor-Actuation/unoq/scissor_motors/python/tilt.py
+Motor-Actuation/unoq/scissor_motors/data/
